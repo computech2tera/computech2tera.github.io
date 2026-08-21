@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Computech2tera - Soluciones de Infraestructura TI</title>
+    <style>
+        body { 
+            font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; 
+            background-color: #0f172a; 
+            color: #e2e8f0; 
+            margin: 0; 
+            padding: 0; 
+            display: flex; 
+            flex-direction: column; 
+            min-height: 100vh; 
+        }
+        header { 
+            padding: 2.5rem; 
+            text-align: center; 
+            background-color: #1e293b; 
+            border-bottom: 3px solid #3b82f6; 
+            box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+        }
+        h1 { 
+            color: #60a5fa; 
+            margin: 0; 
+            font-size: 2.5rem; 
+            letter-spacing: 1px;
+        }
+        .subtitle {
+            color: #94a3b8;
+            font-size: 1.1rem;
+            margin-top: 0.5rem;
+        }
+        main { 
+            flex: 1; 
+            display: flex; 
+            flex-direction: column; 
+            align-items: center; 
+            justify-content: center; 
+            padding: 3rem 1rem; 
+            text-align: center; 
+        }
+        .hero-text { 
+            font-size: 1.25rem; 
+            max-width: 650px; 
+            line-height: 1.6; 
+            margin-bottom: 3rem; 
+        }
+        .product-box { 
+            background-color: #1e293b; 
+            padding: 2.5rem; 
+            border-radius: 12px; 
+            border: 1px solid #334155; 
+            box-shadow: 0 10px 15px -3px rgba(0,0,0,0.5); 
+            max-width: 500px;
+        }
+        h2 { 
+            color: #f8fafc; 
+            margin-top: 0.5rem; 
+            font-size: 1.8rem;
+        }
+        .status { 
+            display: inline-block; 
+            padding: 0.3rem 1rem; 
+            background-color: #2563eb; 
+            color: white; 
+            border-radius: 9999px; 
+            font-size: 0.85rem; 
+            font-weight: bold; 
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            margin-bottom: 1rem; 
+        }
+        .tech-stack {
+            margin-top: 1.5rem;
+            padding-top: 1.5rem;
+            border-top: 1px solid #334155;
+            color: #cbd5e1;
+            font-size: 0.9rem;
+        }
+        footer { 
+            text-align: center; 
+            padding: 1.5rem; 
+            background-color: #0b1120; 
+            font-size: 0.9rem; 
+            color: #64748b; 
+        }
+        a { color: #60a5fa; text-decoration: none; }
+        a:hover { text-decoration: underline; }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Computech2tera</h1>
+        <div class="subtitle">Soluciones Avanzadas en Redes y Sistemas</div>
+    </header>
+    
+    <main>
+        <p class="hero-text">Desarrollamos herramientas de grado empresarial para la automatización, monitoreo de topología y gestión integral de infraestructuras TI.</p>
+        
+        <div class="product-box">
+            <span class="status">Próximo Lanzamiento Comercial</span>
+            <h2>RED Kora</h2>
+            <p>Nuestra plataforma SPA (Single Page Application) diseñada para el monitoreo de red y control de inventario de hardware en tiempo real.</p>
+            
+            <div class="tech-stack">
+                <strong>Ideal para:</strong> Entornos corporativos self-hosted, administración de servidores Windows y auditoría de redes.
+            </div>
+        </div>
+    </main>
+    
+    <footer>
+        <p>&copy; 2026 Computech2tera. Todos los derechos reservados.</p>
+        <p>Contacto de negocios y soporte: <a href="mailto:computech2teracl@gmail.com">computech2teracl@gmail.com</a></p>
+    </footer>
+</body>
+</html>
